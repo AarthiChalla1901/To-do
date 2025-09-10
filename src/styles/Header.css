@@ -1,0 +1,29 @@
+.Header-buttons {
+  display: flex;
+  justify-content: center;   /* center buttons horizontally */
+  gap: 50px;                 /* space between buttons */
+  padding: 40px;
+  background-color: #f5f5f5; /* light gray background */
+  border: 2px solid #ddd; 
+}
+
+.Header-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff; /* blue */
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.Header-buttons button:hover {
+  background-color: #0056b3; /* darker blue on hover */
+  transform: scale(1.05);    /* slight zoom effect */
+}
+
+.Header-buttons button:active {
+  transform: scale(0.95);    /* press-down effect */
+}
